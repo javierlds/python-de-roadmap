@@ -1,0 +1,31 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Compilados Python
+__pycache__/
+*.py[cod]
+
+# Distribución
+*.egg-info/
+build/
+dist/
+
+# Secretos
+.env
+.env.local
+
+# Editores
+.vscode/
+.idea/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
